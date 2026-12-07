@@ -1,0 +1,3 @@
+# id|username|password|nama|kontak|role
+1|admin|da60c6f03166b78d7930ceaf2cd9a1b2:320910b4dcb2de8a7aac8fc918d5aeb615fd3f9f627407e8238c999641130e61|Administrator||admin
+2|warga|5d81cbb697c3bdd9883a8de9e5b88bb1:88a6c654ae2b206acbce75c9c18756636b4d2ce8c45bc30f4716e76d5257215b|Warga Demo||warga

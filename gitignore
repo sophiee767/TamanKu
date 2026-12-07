@@ -1,0 +1,10 @@
+# hasil build
+target/
+
+# data yang dibuat otomatis saat program dijalankan
+data_users.txt
+data_laporan.txt
+foto_laporan/
+
+# pengaturan pribadi NetBeans
+nbproject/private/
